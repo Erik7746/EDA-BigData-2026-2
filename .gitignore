@@ -1,0 +1,54 @@
+# Python y Jupyter
+/BigData20262/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Configuración local y credenciales
+.env
+.env.*
+!.env.example
+!.env.template
+.idea/
+.vs/
+*.code-workspace
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Bronze descargado por 01, incluidas las subcarpetas por año
+/data/bronze/**/*.csv
+/data/bronze/**/*.part
+/data/bronze/**/*.bak
+
+# Datos derivados de Silver y Gold
+/data/silver/*
+!/data/silver/text.txt
+/data/gold/*
+!/data/gold/text.txt
+
+# Modelos regenerables y salidas temporales
+/models/**/*.joblib
+/models/**/*.pkl
+/models/**/*.onnx
+/outputs/**/*.part
+/outputs/**/*.bak
+/outputs/panel_gazole.html
+# Los CSV de resultados y ObservableHQ se conservan para la entrega.
+
+# Compilación del benchmark de C#
+/benchmark_csharp/bin/
+/benchmark_csharp/obj/
+
+# Temporales
+/tmp/*
+!/tmp/text.txt
+*.log
+~$*

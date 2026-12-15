@@ -1,0 +1,3 @@
+metodo,origenes_con_decision,origenes_comunes_evaluados,diferencia_media_eur_l,mejora,igual,empeora,espera_adicional_media_dias
+Persistencia,326,281,0.0,0,281,0,0.0
+Ridge,326,281,0.0020943060498220586,97,105,79,3.1637010676156585
