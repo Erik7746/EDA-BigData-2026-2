@@ -45,14 +45,16 @@ El cuaderno 02 · Silver trabaja con los archivos locales de Bronze. Si falta al
 
 ## Guion de demostración | 15 minutos
 
-| Tiempo | Intervención y evidencia |
-|---|---|
-| 0–2 min | Compras plantea el plazo de siete días, la alternativa inmediata y la métrica de éxito. |
-| 2–5 min | Datos muestra las repeticiones, el Brent posterior al reporte y cómo se pasa a un cierre por estación. Explica por qué 40 días de prueba no tienen mediana válida. |
-| 5–9 min | Modelado presenta los cortes y compara Ridge con persistencia. El MAE medio pasa de 0,03361 a 0,03047 €/L. Mostrar el sesgo en alzas y el deterioro de la cobertura de las bandas. |
-| 9–13 min | En ObservableHQ, seleccionar el 13/09/2026. Con siete días el mínimo cae el viernes 18. Con tres, el lunes 14. Volver a siete y comparar 0,0038 €/L de ventaja prevista con 0,0173 €/L de error P80. Revelar el resultado. El viernes fue 0,082 €/L más caro. Contrastar con el 21/11, cuando esperar resultó 0,076 €/L más barato. |
-| 13–15 min | Cierre presenta 97 mejoras, 105 empates y 79 empeoramientos. La diferencia media equivale a 2,09 € por 1 000 L con 3,16 días adicionales de espera. Proponer un piloto con ofertas, inventario y costo efectivo. |
+Abre la [presentación final](reports/Presentacion_Final_Pronostico_Diesel_Francia.pptx) y los tres cuadernos. Cada uno empieza con **Resultados para la exposición** y muestra salidas calculadas a partir de los CSV publicados. Ahí puedes revisar la evidencia sin preparar Bronze ni entrenar Ridge durante la exposición. Para refrescar las salidas, ejecuta las celdas de ese bloque en orden.
 
-Repartir los bloques entre los integrantes con tiempos similares y ensayar el cambio de expositor. Para defender el caso de cobertura baja, elegir el 01/11. La última mediana válida tiene 39 días de antigüedad. Priorizar una cotización actual. Las bandas históricas solo cubrieron el 43,5 % de los pares de 2026. Los 281 orígenes se solapan, por lo que sería incorrecto sumar las diferencias como ahorro realizado.
+| Tiempo | Diapositivas | Evidencia en los cuadernos |
+|---|---|---|
+| 0–2 min | 1 a 4 | **01 · Exploración.** Presenta la pregunta de la portada y distingue el precio de referencia, el pronóstico y la decisión de cotizar. |
+| 2–5 min | 5 y 6 | **01 · Exploración** para los 47 CSV y las repeticiones. **02 · Silver** para los totales de la auditoría, la vigencia de 168 horas y los 40 días sin mediana válida. |
+| 5–9 min | 7 a 11 | **03 · Gold.** Muestra la validación temporal, la reducción del MAE del 9,35 %, los siete valores de la última emisión, el sesgo en alzas y la cobertura de las bandas. |
+| 9–13 min | 12 | **03 · Gold.** Compara el plazo de siete días con el de tres en el caso del 13/09/2026. Muestra la ventaja prevista de 0,0038 €/L y su error histórico P80 de 0,0173 €/L antes de revelar que la referencia del viernes fue 0,082 €/L mayor. |
+| 13–15 min | 13 y 14 | **03 · Gold.** Usa las 281 ventanas comparables para explicar la diferencia media de 2,09 € por 1 000 L y los 3,16 días de espera adicional. Cierra con el piloto de ocho semanas. |
+
+Para mostrar la simulación basta el cuaderno 03, que usa los archivos preparados para ObservableHQ. Las ventanas históricas se solapan y la diferencia media se calcula sobre el precio de referencia del panel. El piloto evaluaría el costo efectivo por litro con ofertas y compras reales.
 
 Material de referencia del curso RIDEMATCH y [Forecasting: Principles and Practice](https://otexts.com/fpp3/toolbox.html). La revisión y las pruebas contaron con apoyo de ChatGPT/Codex. Las cifras proceden de la ejecución de los cuadernos.
